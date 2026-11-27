@@ -15,6 +15,7 @@ Prepared by Mia Lorenz (RevOps) and Daniel Reed (Marketing) for the 2026 budget,
 | Win rate (Opportunity to Won) | 28% |
 | AEs | 10 (DACH quota EUR 420k, US quota USD 480k, Enterprise EUR 900k) |
 | SDR target | 45 SQLs per quarter each |
+| Marketing programme budget | EUR 1.0M (paid media, events, content, website and agency fees; salaries and tools are separate) |
 
 Initiatives behind the plan:
 1. Move the AE threshold from 200 to 50 employees (January) to give AEs more pipeline.
@@ -24,3 +25,5 @@ Initiatives behind the plan:
 5. Triple MQL volume through paid, content and events.
 
 Math used for the MQL target: 4 quarters x 1,200 MQLs x 30% x 75% x 28% = about 300 new deals, at an average ACV of EUR 35k = EUR 10.5M new ARR.
+
+Note added by Martin Engel (CFO), 30 October 2026: for 2027 planning, the marketing programme budget is EUR 3.0M, with the same scope as the 2026 line above. The board agreed the increase to fund the 2027 growth target. The split across channels, motions and markets is open.
