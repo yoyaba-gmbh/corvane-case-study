@@ -22,7 +22,8 @@ Hi, Jan here (Sales Ops). Anna asked me to pull everything we have. I did not ha
 - stripe_subscriptions.csv: self-serve customers. These are not in HubSpot as customers (the sync is off).
 - finance_arr_by_motion_monthly.csv: Martin's ARR sheet. It never matches HubSpot. Martin says HubSpot is wrong.
 - google_ads_*, linkedin_ads_*: from Clara in marketing and the paid agency. The ad exports start in January 2025. Performance Max does not report search terms. The LinkedIn demographics file covers January to October 2026 only and leaves out small segments.
-- search_console_*, ai_search_*, ahrefs_domain_overview_monthly.csv, website_content_inventory.csv, website_traffic_daily.csv: from the website team. The Search Console query file is only the 12 queries they track by hand.
+- search_console_*, ai_search_*, ahrefs_domain_overview_monthly.csv, website_content_inventory.csv, website_traffic_daily.csv: from the website team. search_console_queries_monthly.csv is only the 12 queries they track by hand. search_console_queries_top500_monthly.csv is the 500 queries with the most clicks, pulled through the API; Google does not name every query, so it adds up to less than the pages file. ai_search_prompts_monthly.csv is the ten prompts their AI visibility tool runs for each cluster.
+- screaming_frog_crawl_export.csv: a crawl of the URLs in the content inventory, run by the website team on 30 October.
 - marketing_events.csv, g2_reviews.csv, productboard_top_requests.csv, gtm_team_roster.csv, gtm_tool_licenses.csv: various.
 
 ## Things I know are off
